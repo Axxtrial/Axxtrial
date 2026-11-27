@@ -1,7 +1,5 @@
 ### Hi, I'm Alex 👋
 
-> *Write your short bio here (2–3 lines about yourself and what you build).*
-
 - ☕ **Current focus:** **Java** development, mainly building custom Minecraft plugins and server systems.
 - 🌐 **Also working with:** Web development (frontend/backend), Python scripting, and server administration.
 
