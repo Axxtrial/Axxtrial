@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Alex 👋
 
-<!--
-**Axxtrial/Axxtrial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *Write your short bio here (2–3 lines about yourself and what you build).*
 
-Here are some ideas to get you started:
+- ☕ **Current focus:** **Java** development, mainly building custom Minecraft plugins and server systems.
+- 🌐 **Also working with:** Web development (frontend/backend), Python scripting, and server administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,py,js,html,css,react,nextjs,tailwind,git,linux" />
+  </a>
+</p>
+
+---
+
+### GitHub Stats
+
+<p align="left">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Axxtrial&show_icons=true&hide_border=true&bg_color=00000000&title_color=8855FF&icon_color=8855FF&text_color=9ca3af&include_all_commits=true&count_private=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axxtrial&layout=compact&hide_border=true&bg_color=00000000&title_color=8855FF&text_color=9ca3af" />
+</p>
